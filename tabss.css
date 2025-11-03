@@ -1,0 +1,39 @@
+body{
+    background-color: bisque;
+    margin: 0;
+    padding:0;
+    text-align: center;
+}
+header{
+    background: linear-gradient(to top, bisque, blue, bisque);
+    color: aliceblue;
+}
+table{
+    width: 50%;
+    /* prevents borders from stacking */
+    border-collapse: collapse;
+    justify-content: center;
+    margin: 20px;
+    padding: 10px;
+}
+caption{
+    text-align:center;
+}
+th{
+    text-align: left;
+    background-color: rgb(1, 1, 204);
+    color: aliceblue;
+}
+th, td{
+    padding:5px;
+    border: 2px solid;
+}
+tr:nth-child(odd){
+    background-color: rgb(250, 203, 147);
+}
+tr:hover{
+    background-color: rgb(223, 196, 164);
+}
+tr:nth-child(odd):hover{
+    background-color: rgb(245, 189, 122)
+}
